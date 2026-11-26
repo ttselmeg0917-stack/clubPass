@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ClubPass — Туршилтын загвар</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <div class="side">
+    <h1>ClubPass</h1>
+    <p>Оюутны клубын арга хэмжээ, бүртгэл, QR тасалбарын систем — Туршилтын загвар </p>
+    <h3>Үүрэг сонгох</h3>
+    <button class="rolebtn" data-role="student">👤 Оюутан</button>
+    <button class="rolebtn" data-role="org">🗂 Зохион байгуулагч</button>
+    <button class="rolebtn" data-role="staff">📷 Ирц бүртгэгч</button>
+    <button class="rolebtn" data-role="admin">🏛 Админ</button>
+    <button class="rolebtn" data-role="logout">↩ Нэвтрэх дэлгэц</button>
+    <h3>Туршиж үзэх сценари</h3>
+    <div class="fr">
+      1. Оюутнаар нэвтэрч арга хэмжээнд бүртгүүлэх → QR тасалбар авах<br>
+      2. Дүүрсэн / хугацаа дууссан арга хэмжээнд бүртгүүлэхийг оролдох<br>
+      3. Зохион байгуулагчаар шинэ арга хэмжээ үүсгэх<br>
+      4. Ирц бүртгэгчээр QR уншуулах (хүчинтэй / ашиглагдсан / хүчингүй)<br>
+      5. Тайлан харах, CSV татах
+    </div>
+    <h3>Хамрагдсан шаардлага</h3>
+    <div class="fr">FR1 Нэгдсэн жагсаалт, хайлт, шүүлт · FR2 Арга хэмжээ үүсгэх/цуцлах · FR3 Давхар бүртгэлийн хяналт · FR4 Суудал, хугацааны хяналт · FR5 QR тасалбар · FR6 Бүртгэл цуцлах · FR7 QR ирц, гараар бүртгэх · FR8 Тайлан, экспорт · FR9 Эрхийн ялгаа</div>
+  </div>
+
+  <div class="phone"><div class="screen" id="screen">
+    <div class="top"><button class="back" id="back" style="display:none">‹</button><h2 id="title">ClubPass</h2></div>
+    <div class="body" id="body"></div>
+    <div class="nav" id="nav"></div>
+    <div class="toast" id="toast"></div>
+  </div></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
